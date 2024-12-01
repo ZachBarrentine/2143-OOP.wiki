@@ -21,7 +21,7 @@
 
 ### **[[Composition]]**
 
-### **Constructors and Destructors**
+### **[[Constructors and Destructors|Constructors & Destructors]]**
 
 ### **Design Patterns (e.g., Singleton, Factory, Observer)**
 
