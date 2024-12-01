@@ -2,6 +2,6 @@
 
 > Attributes of data represent the raw value, otherwise known as _state_. 
 
-##Properties
+## Properties
 
 > Properties of data represent the validation and checking process of data. This may be done through getters and setters.
