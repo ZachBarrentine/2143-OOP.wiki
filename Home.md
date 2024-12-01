@@ -13,7 +13,7 @@
 
 ### **[[Attributes / Properties| Attributes & Properties]]**
 
-### **Class Variable**
+### **[[Class Variable]]**
 
 ### **Classes and Objects**
 
