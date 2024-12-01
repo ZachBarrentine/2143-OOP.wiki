@@ -7,7 +7,7 @@
 
 ### **[[Abstract Classes and Interfaces]]**
 
-### **Abstraction**
+### **[[Abstraction]]**
 
 ### **Access Modifiers (Public, Private, Protected)**
 
