@@ -9,7 +9,7 @@
 
 ### **[[Abstraction]]**
 
-### **Access Modifiers (Public, Private, Protected)**
+### **[[Access Modifiers (Public, Private, Protected)]]**
 
 ### **Attributes / Properties**
 
