@@ -23,7 +23,7 @@
 
 ### **[[Constructors and Destructors|Constructors & Destructors]]**
 
-### **Design Patterns (e.g., Singleton, Factory, Observer)**
+### **[[Design Patterns (e.g., Singleton, Factory, Observer)|Design Patterns]]**
 
 ### **Encapsulation**
 
