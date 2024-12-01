@@ -17,7 +17,7 @@
 
 ### **[[Classes and Objects|Classes & Objects]]**
 
-### **Collections and Iterators**
+### **[[Collections and Iterators|Collections & Iterators]]**
 
 ### **Composition**
 
