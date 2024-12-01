@@ -19,7 +19,7 @@
 
 ### **[[Collections and Iterators|Collections & Iterators]]**
 
-### **Composition**
+### **[[Composition]]**
 
 ### **Constructors and Destructors**
 
