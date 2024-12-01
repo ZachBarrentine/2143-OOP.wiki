@@ -11,7 +11,7 @@
 
 ### **[[Access Modifiers (Public, Private, Protected)]]**
 
-### **Attributes / Properties**
+### **[[Attributes / Properties| Attributes & Properties]]**
 
 ### **Class Variable**
 
