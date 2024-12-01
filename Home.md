@@ -15,7 +15,7 @@
 
 ### **[[Class Variable]]**
 
-### **Classes and Objects**
+### **[[Classes and Objects|Classes & Objects]]**
 
 ### **Collections and Iterators**
 
