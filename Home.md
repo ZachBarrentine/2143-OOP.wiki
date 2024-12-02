@@ -27,7 +27,7 @@
 
 ### **[[Encapsulation]]**
 
-### **Exception Handling**
+### **[[Exception Handling]]**
 
 ### **File I/O in OOP**
 
