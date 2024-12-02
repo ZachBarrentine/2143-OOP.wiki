@@ -33,7 +33,7 @@
 
 ### **[[Friends]]**
 
-### **Generics and Templates**
+### **[[Generics and Templates]]**
 
 ### **Inheritance**
 
