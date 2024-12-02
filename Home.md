@@ -25,7 +25,7 @@
 
 ### **[[Design Patterns (e.g., Singleton, Factory, Observer)|Design Patterns]]**
 
-### **Encapsulation**
+### **[[Encapsulation]]**
 
 ### **Exception Handling**
 
