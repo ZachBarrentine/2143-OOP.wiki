@@ -45,11 +45,11 @@
 
 ### **[[Method Overloading]]**
 
-### **Method**
+### **[[Method]]**
 
-### **Multiple Inheritance**
+### **[[Multiple Inheritance]]**
 
- ### **Multithreading in OOP (time permitting)**
+ ### **[[Multithreading in OOP (time permitting)]]**
 
 ###  **Object Relationships (Association, Aggregation, Composition)**
 
