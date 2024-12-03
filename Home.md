@@ -35,7 +35,7 @@
 
 ### **[[Generics and Templates]]**
 
-### **Inheritance**
+### **[[Inheritance]]**
 
 ### **Instance Variable**
 
