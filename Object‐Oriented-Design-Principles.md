@@ -1,0 +1,3 @@
+## Object-Oriented Design Principles
+
+> Object-Oriented Design Principles are rulesets that help developers to maintain and create efficient, reusable frameworks. These allow for a concise structure and efficient inheritance, encapsulation, abstraction, and other key OOP concepts. Some examples of Object-Oriented Design Principles include the Open-Closed Principle (OCP) and Single Responsibility Principle (SRP).
