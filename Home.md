@@ -41,7 +41,7 @@
 
 ### **[[Member Variable]]**
 
-### **Memory Management (Garbage Collection, Pointers)**
+### **[[Memory Management (Garbage Collection, Pointers)]]**
 
 ### **Method Overloading**
 
