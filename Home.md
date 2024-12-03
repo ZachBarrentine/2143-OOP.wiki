@@ -37,9 +37,9 @@
 
 ### **[[Inheritance]]**
 
-### **Instance Variable**
+### **[[Instance Variable]]**
 
-### **Member Variable**
+### **[[Member Variable]]**
 
 ### **Memory Management (Garbage Collection, Pointers)**
 
