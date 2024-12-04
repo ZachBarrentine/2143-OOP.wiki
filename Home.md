@@ -61,7 +61,7 @@
 
 ###  **[[Polymorphism]]**
 
-###  **Public / Private / Protected**
+###  **[[Public / Private / Protected|Public & Private & Protected]]**
 
 ###  **SOLID Principles**
 
