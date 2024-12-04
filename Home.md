@@ -63,7 +63,7 @@
 
 ###  **[[Public / Private / Protected|Public & Private & Protected]]**
 
-###  **SOLID Principles**
+###  **[[SOLID Principles]]**
 
 ###  **Static (Methods and Variables)**
 
