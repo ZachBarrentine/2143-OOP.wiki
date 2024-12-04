@@ -65,7 +65,7 @@
 
 ###  **[[SOLID Principles]]**
 
-###  **Static (Methods and Variables)**
+###  **[[Static (Methods and Variables)]]**
 
 ###  **Testing in OOP (Unit Testing, Test-Driven Development)**
 
