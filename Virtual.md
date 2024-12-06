@@ -1,0 +1,3 @@
+## Virtual
+
+> The Virtual keyword is used to allow methods to be overridden by a child class while having their own distinct behavior within the current class. In cases where a developer fully intends for a method to be overridden and does not wish for the method to have a behavior in its base class, a pure virtual method can be used. Some perks that come from using the Virtual keyword are an organized structure, such as a roadmap for how classes will interact and inherit, and an allowance for code reusability, both of which can help the programmer in the long term.
