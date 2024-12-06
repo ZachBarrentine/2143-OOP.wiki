@@ -9,3 +9,7 @@
 ### Pointers
 
 > A Pointer is a variable that stores the address of a variable or an object. This can be used to organize and control memory usage in a program.
+
+![Image of Garbage Collection](https://ramanisandeep.wordpress.com/wp-content/uploads/2010/01/soh2.png)
+
+![Image of Pointers](https://www.programiz.com/sites/tutorial2program/files/cpp-pointer-working_0.png)
