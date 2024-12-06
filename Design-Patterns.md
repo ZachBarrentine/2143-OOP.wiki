@@ -13,3 +13,5 @@
 ### Observer
 
 > Observer is a style of Design Pattern used for notifying other objects on any changes without necessarily knowing how many observers there are or who.
+
+![Image of Design Patterns](https://media.licdn.com/dms/image/v2/D4D12AQGgaMbYMEjm3w/article-inline_image-shrink_1500_2232/article-inline_image-shrink_1500_2232/0/1679742588155?e=1738195200&v=beta&t=tkToRAkQlCPOr-H1E3XpQ-VBq540wGTYE9oDPQkEW2Q)
